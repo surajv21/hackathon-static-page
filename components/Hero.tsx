@@ -14,7 +14,7 @@ const Hero: React.FC = () => {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a 
-              href="#demo"
+              href="https://cerulean-heliotrope-37bb9b.netlify.app/"
               className="w-full sm:w-auto px-10 py-4 bg-gray-900 text-white font-semibold rounded-xl hover:bg-gray-800 transition-all flex items-center justify-center gap-2 shadow-lg active:scale-95 text-lg"
             >
               View Live Demo
